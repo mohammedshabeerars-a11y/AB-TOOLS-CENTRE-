@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AB TOOLS CENTRE | Power tools and hand tools, order on WhatsApp</title>
+<meta name="description" content="Shop power tools and hand tools from Bosch, Stanley, DeWalt and more at AB TOOLS CENTRE. Browse online, then order or enquire on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --concrete:#E6E3DC; --paper:#F3F1EB; --ink:#16202E; --tape:#F2C200; --steel:#6B7683; --red:#C4321F; --green:#1E7B4B; --white:#fff;
+  --line:rgba(22,32,46,.16);
+  --display:'Archivo','Arial Narrow',system-ui,sans-serif;
+  --body:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);font-size:16px;line-height:1.55;color:var(--ink);background:var(--paper)}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1,h2,h3{font-family:var(--display);line-height:1.02;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;font-stretch:90%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:2px solid var(--ink);background:var(--ink);color:var(--paper);padding:.7rem 1.2rem;font-weight:600;border-radius:4px;text-decoration:none;transition:transform .15s,background .15s,color .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn.yellow{background:var(--tape);color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.wa{background:#1FA855;border-color:#1FA855;color:#fff}
+.btn.small{padding:.45rem .8rem;font-size:.9rem}
+.btn.danger{background:var(--red);border-color:var(--red);color:#fff}
+.btn[disabled]{opacity:.5;cursor:not-allowed;transform:none}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:2px solid var(--ink)}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-right:auto}
+.brand-mark{width:38px;height:38px;border-radius:4px;background:var(--tape);border:2px solid var(--ink);display:grid;place-items:center;font-family:var(--display);font-weight:900;font-size:1rem;overflow:hidden}
+.brand-mark img{width:100%;height:100%;object-fit:contain}
+.brand-name{font-family:var(--display);font-weight:900;font-stretch:85%;font-size:1.35rem;letter-spacing:.01em}
+.nav{display:flex;gap:1.4rem}
+.nav a{text-decoration:none;font-weight:500;padding:.2rem 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--tape)}
+.icon-btn{position:relative;display:inline-flex;align-items:center;gap:.4rem;background:var(--ink);color:var(--paper);border:0;border-radius:4px;padding:.55rem .9rem;font-weight:600}
+.badge{background:var(--tape);color:var(--ink);border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:.8rem;font-weight:700;padding:0 6px}
+.badge.bump{animation:bump .35s}
+@keyframes bump{50%{transform:scale(1.5)}}
+
+/* hero with tape measure */
+.hero{background:var(--concrete);padding:0 0 4.5rem;overflow:hidden;border-bottom:2px solid var(--ink)}
+.tape-row{display:flex;align-items:flex-start;margin-top:2.2rem}
+.tape-wrap{width:0;overflow:hidden;animation:pull 1.9s cubic-bezier(.16,.84,.24,1) .15s forwards}
+@keyframes pull{to{width:calc(100% - 22px)}}
+.tape{position:relative;width:2900px;height:66px;background:
+  repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 40px) top left/100% 24px no-repeat,
+  repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 8px) top left/100% 12px no-repeat,
+  var(--tape);border-block:2px solid var(--ink)}
+.tape span{position:absolute;top:27px;font-family:var(--display);font-weight:800;font-size:.8rem;transform:translateX(-50%)}
+.tape-hook{flex:none;width:22px;height:92px;background:var(--ink);border-radius:0 6px 6px 0;margin-top:-13px}
+.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:end;padding-top:3.2rem}
+.hero h1{font-size:clamp(2.8rem,8.5vw,6.6rem);font-weight:900;font-stretch:80%;max-width:11ch;opacity:0;animation:rise .8s ease 1.5s forwards}
+.hero p.lead{font-size:1.2rem;max-width:34rem;margin:1.4rem 0 1.8rem;opacity:0;animation:rise .8s ease 1.7s forwards}
+.hero .cta{display:flex;flex-wrap:wrap;gap:.8rem;opacity:0;animation:rise .8s ease 1.9s forwards}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero-card{background:var(--paper);border:2px solid var(--ink);border-radius:6px;padding:1.4rem;box-shadow:8px 8px 0 var(--ink);opacity:0;animation:rise .8s ease 2.1s forwards}
+.hero-card h3{font-size:1.5rem;font-weight:800;font-stretch:90%;margin-bottom:.5rem}
+.hero-card p{margin:.2rem 0 1rem}
+.hero-card .stack{display:grid;gap:.6rem}
+
+/* editable offers banner */
+.offer-banner{display:none;background:var(--tape);color:var(--ink);border-bottom:2px solid var(--ink);overflow:hidden;white-space:nowrap}
+.offer-banner.active{display:block}
+.offer-banner-track{display:inline-flex;min-width:100%;width:max-content;animation:offer-slide 24s linear infinite}
+.offer-banner span{font-family:var(--display);font-weight:900;font-size:1.05rem;padding:.65rem 2rem}
+@keyframes offer-slide{to{transform:translateX(-50%)}}
+/* brand marquee */
+.marquee{background:var(--ink);color:var(--paper);overflow:hidden;border-bottom:2px solid var(--ink)}
+.marquee-track{display:flex;width:max-content;animation:slide 26s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{font-family:var(--display);font-weight:900;font-stretch:80%;font-size:2rem;padding:.7rem 2.4rem;white-space:nowrap}
+.marquee-track span:nth-child(3n+2){color:var(--tape)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* shop */
+.section{padding:4.5rem 0}
+.section-head{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:end;justify-content:space-between;margin-bottom:1.8rem}
+.section-head p{margin:.5rem 0 0;max-width:32rem;color:#3d4958}
+.filters{display:grid;grid-template-columns:1fr auto auto;gap:.8rem;margin-bottom:1rem}
+.filters input,.filters select{border:2px solid var(--ink);background:var(--white);border-radius:4px;padding:.65rem .8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.chip{border:2px solid var(--ink);background:transparent;border-radius:99px;padding:.3rem .9rem;font-weight:500}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem}
+.card{background:var(--white);border:2px solid var(--ink);border-radius:6px;display:flex;flex-direction:column;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--ink)}
+.tile{position:relative;aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;border-bottom:2px solid var(--ink);background:
+  linear-gradient(var(--line) 1px,transparent 1px) 0 0/24px 24px,
+  linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/24px 24px,var(--tbg)}
+.tile img{width:100%;height:100%;object-fit:contain;background:#fff}
+.tile b{font-family:var(--display);font-weight:900;font-stretch:75%;font-size:2.6rem;color:var(--tfg);text-align:center;padding:0 .5rem;line-height:1}
+.tag{position:absolute;top:.6rem;left:.6rem;background:var(--red);color:#fff;font-size:.8rem;font-weight:700;padding:.1rem .5rem;border-radius:3px}
+.tag.demo{background:var(--ink);left:auto;right:.6rem}
+.tag.out{background:var(--steel)}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.card-meta{font-size:.85rem;color:var(--steel);font-weight:500}
+.card h3{font-size:1.15rem;font-weight:700;font-stretch:95%;line-height:1.2}
+.card p{margin:0;font-size:.92rem;color:#3d4958;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.price{margin-top:auto;padding-top:.5rem;display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}
+.price strong{font-family:var(--display);font-size:1.5rem;font-weight:800}
+.price s{color:var(--steel)}
+.price em{font-style:normal;font-weight:600;color:var(--green);font-size:.9rem}
+.price .ask{font-weight:600;color:var(--steel)}
+.card-actions{display:flex;gap:.5rem;margin-top:.7rem}
+.card-actions .btn{flex:1}
+.empty{grid-column:1/-1;border:2px dashed var(--ink);border-radius:6px;padding:2.5rem;text-align:center}
+
+/* about + visit */
+.about{background:var(--concrete);border-block:2px solid var(--ink)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.about p{max-width:36rem;margin:1rem 0 0}
+.facts{display:grid;gap:1rem;align-content:start}
+.fact{background:var(--paper);border:2px solid var(--ink);border-radius:6px;padding:1rem 1.2rem}
+.fact h3{font-size:1.1rem;font-weight:800;margin-bottom:.2rem}
+.fact p{margin:0}
+.visit-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:2rem}
+.map-box{border:2px solid var(--ink);border-radius:6px;overflow:hidden;min-height:380px;background:var(--concrete);display:grid}
+.map-box iframe{width:100%;height:100%;min-height:380px;border:0}
+.map-empty{display:grid;place-items:center;text-align:center;padding:2rem}
+.contact-list{display:grid;gap:1rem;align-content:start}
+.contact-list .fact a{font-weight:600}
+.socials{display:flex;flex-wrap:wrap;gap:.6rem}
+.dist{font-weight:600;color:var(--green);margin:.4rem 0 0}
+footer{background:var(--ink);color:var(--paper);padding:2.5rem 0}
+.foot{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:center}
+footer a{color:var(--tape)}
+
+/* floating whatsapp */
+.fab{position:fixed;right:1.1rem;bottom:1.1rem;z-index:50;width:62px;height:62px;border-radius:50%;background:#1FA855;color:#fff;border:3px solid var(--ink);display:grid;place-items:center;box-shadow:4px 4px 0 var(--ink);animation:pulse 2.6s infinite}
+.fab:hover{transform:scale(1.08)}
+@keyframes pulse{0%,70%,100%{box-shadow:4px 4px 0 var(--ink),0 0 0 0 rgba(31,168,85,.5)}85%{box-shadow:4px 4px 0 var(--ink),0 0 0 16px rgba(31,168,85,0)}}
+
+/* cart drawer */
+.scrim{position:fixed;inset:0;background:rgba(22,32,46,.55);opacity:0;pointer-events:none;transition:opacity .25s;z-index:60}
+.scrim.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(440px,100%);background:var(--paper);border-left:2px solid var(--ink);z-index:70;transform:translateX(100%);transition:transform .35s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+.drawer.open{transform:none}
+.drawer header{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.2rem;border-bottom:2px solid var(--ink)}
+.drawer h2{font-size:1.6rem}
+.drawer .items{flex:1;overflow:auto;padding:1rem 1.2rem;display:grid;gap:.8rem;align-content:start}
+.line{display:grid;grid-template-columns:1fr auto;gap:.3rem .8rem;border:2px solid var(--ink);background:var(--white);border-radius:6px;padding:.7rem}
+.line b{font-weight:600}
+.line small{color:var(--steel)}
+.qty{display:inline-flex;align-items:center;border:2px solid var(--ink);border-radius:4px}
+.qty button{border:0;background:transparent;width:30px;height:30px;font-size:1.1rem}
+.qty span{min-width:26px;text-align:center;font-weight:600}
+.drawer footer{background:var(--paper);color:var(--ink);padding:1rem 1.2rem;border-top:2px solid var(--ink);display:grid;gap:.7rem}
+.drawer footer input{border:2px solid var(--ink);border-radius:4px;padding:.6rem .8rem;background:var(--white)}
+.total{display:flex;justify-content:space-between;font-weight:700}
+.link{background:none;border:0;text-decoration:underline;padding:0;color:var(--steel)}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,120px);background:var(--ink);color:var(--paper);padding:.8rem 1.2rem;border-radius:6px;border:2px solid var(--tape);z-index:90;max-width:90vw;transition:transform .3s}
+.toast.show{transform:translate(-50%,0)}
+
+/* admin */
+.admin{background:var(--concrete);min-height:100vh}
+.admin-top{background:var(--ink);color:var(--paper);padding:.9rem 0}
+.admin-top .bar{padding:0}
+.admin-top .brand-name{color:var(--paper)}
+.panel{background:var(--paper);border:2px solid var(--ink);border-radius:6px;padding:1.4rem;margin:1.5rem 0}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem}
+.tabs button{border:2px solid var(--ink);background:var(--paper);border-radius:4px;padding:.5rem 1rem;font-weight:600}
+.tabs button[aria-selected="true"]{background:var(--tape)}
+.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.field{display:grid;gap:.3rem}
+.field.full{grid-column:1/-1}
+.field label{font-weight:600;font-size:.92rem}
+.field input,.field select,.field textarea{border:2px solid var(--ink);border-radius:4px;padding:.6rem .7rem;background:var(--white)}
+.field small{color:var(--steel)}
+.check{display:flex;align-items:center;gap:.5rem}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{text-align:left;padding:.6rem .5rem;border-bottom:1px solid var(--line);vertical-align:middle}
+.table td.act{display:flex;gap:.4rem;flex-wrap:wrap}
+.thumb{width:48px;height:36px;border:1px solid var(--ink);border-radius:3px;object-fit:cover;background:var(--concrete)}
+.notice{background:#FFF3BF;border:2px solid var(--ink);border-radius:6px;padding:.8rem 1rem;margin-top:1rem}
+.login{max-width:380px;margin:12vh auto;text-align:left}
+.save-status{margin-top:.8rem;font-weight:700;min-height:1.5rem;color:var(--green)}
+.table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.table-wrap .table{min-width:0}.field input,.field select,.field textarea{width:100%;min-width:0}.panel{min-width:0;overflow-wrap:anywhere}
+@media(max-width:560px){
+ .wrap{width:min(calc(100% - 28px),1200px)}
+ .bar{gap:.5rem}.brand-name{font-size:1.05rem}.brand-mark{width:34px;height:34px}
+ .hero{padding-bottom:2.5rem}.hero-grid{gap:1.5rem;padding-top:2rem}.hero h1{font-size:clamp(2.5rem,13vw,4rem)}
+ .hero p.lead{font-size:1rem}.section{padding:3rem 0}.grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:1rem}
+ .card-actions{flex-direction:column}.filters{grid-template-columns:1fr}.filters input{grid-column:auto}
+ .panel{padding:1rem;margin:1rem 0}.tabs{gap:.35rem}.tabs button{flex:1 1 auto;padding:.55rem .65rem}
+ .table{min-width:600px}.table-wrap{margin-inline:-.2rem}.table-wrap .table{min-width:600px}.form-grid[style*="minmax(0,1fr) auto"]{grid-template-columns:1fr!important}.form-grid[style*="minmax(0,1fr) auto"] .btn{width:100%}
+ .fab{width:54px;height:54px;right:.7rem;bottom:.7rem}
+ .offer-banner span{font-size:.95rem;padding:.6rem 1.2rem}
+}
+.hidden{display:none!important}
+
+@media (max-width:860px){
+  .hero-grid,.about-grid,.visit-grid{grid-template-columns:1fr}
+  .nav{display:none}
+  .filters{grid-template-columns:1fr 1fr}
+  .filters input{grid-column:1/-1}
+  .form-grid{grid-template-columns:1fr}
+  .table .hide-s{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .tape-wrap{width:calc(100% - 22px)}
+  .hero h1,.hero p.lead,.hero .cta,.hero-card{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ CUSTOMER SHOP ============ -->
+<div id="shop-view">
+  <a class="sr" href="#shop">Skip to products</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#/" aria-label="AB TOOLS CENTRE home">
+        <span class="brand-mark" id="logo-mark">AB</span>
+        <span class="brand-name" id="shop-name">AB TOOLS CENTRE</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#shop" data-jump="shop">Shop</a>
+        <a href="#about" data-jump="about">About</a>
+        <a href="#visit" data-jump="visit">Visit us</a>
+      </nav>
+      <button class="icon-btn" id="open-cart" aria-label="Open your list">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>
+        My list <span class="badge" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div class="offer-banner" id="offer-banner" aria-label="Shop offers"><div class="offer-banner-track" id="offer-banner-track"></div></div>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="tape-row" aria-hidden="true">
+          <div class="tape-wrap"><div class="tape" id="tape"></div></div>
+          <div class="tape-hook"></div>
+        </div>
+        <div class="hero-grid">
+          <div>
+            <h1 id="hero-title">Power tools for every job.</h1>
+            <p class="lead" id="tagline">Bosch, Stanley, DeWalt and more. Pick your tools, then order on WhatsApp.</p>
+            <div class="cta">
+              <a class="btn" href="#shop" data-jump="shop">Browse tools</a>
+              <button class="btn wa" id="hero-wa">Chat on WhatsApp</button>
+            </div>
+          </div>
+          <aside class="hero-card">
+            <h3>Visit the shop</h3>
+            <p id="hero-address">Find us on Google Maps and get directions from where you are.</p>
+            <div class="stack">
+              <a class="btn yellow" href="#visit" data-jump="visit">See location and directions</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+    <section class="section" id="shop" aria-labelledby="shop-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 id="shop-title">Shop tools</h2>
+            <p>Add tools to your list and send it to us on WhatsApp, or tap Enquire on any tool to ask about price and stock.</p>
+          </div>
+        </div>
+        <div class="filters" role="search">
+          <label class="sr" for="q">Search tools</label>
+          <input id="q" type="search" placeholder="Search by tool or brand">
+          <label class="sr" for="brand-filter">Brand</label>
+          <select id="brand-filter"></select>
+          <label class="sr" for="sort">Sort</label>
+          <select id="sort">
+            <option value="featured">Sort: Featured</option>
+            <option value="name">Name A to Z</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+          </select>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+        <div class="grid" id="grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div>
+          <h2 id="about-title">About us</h2>
+          <p id="about-text"></p>
+        </div>
+        <div class="facts" id="facts"></div>
+      </div>
+    </section>
+
+    <section class="section" id="visit" aria-labelledby="visit-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 id="visit-title">Visit us</h2>
+            <p>Open the map, or let your phone work out the route from where you are.</p>
+          </div>
+        </div>
+        <div class="visit-grid">
+          <div class="map-box" id="map-box"></div>
+          <div class="contact-list">
+            <div class="fact">
+              <h3>Directions</h3>
+              <div class="stack" style="display:grid;gap:.6rem;margin-top:.5rem">
+                <button class="btn yellow" id="dir-me">Directions from my location</button>
+                <a class="btn ghost" id="dir-open" href="#" target="_blank" rel="noopener">Open in Google Maps</a>
+              </div>
+              <p class="dist" id="dist" aria-live="polite"></p>
+            </div>
+            <div class="fact" id="hours-fact"></div>
+            <div class="fact" id="contact-fact"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div><strong id="foot-name">AB TOOLS CENTRE</strong><br><small>Prices and stock can change. Please confirm on WhatsApp before you buy.</small></div>
+      <a href="#/admin">Owner login</a>
+    </div>
+  </footer>
+
+  <button class="fab" id="fab-wa" aria-label="Chat with us on WhatsApp">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.1L2 22l5-1.6A9.9 9.9 0 1 0 12.04 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .9.9-2.9-.2-.3A8 8 0 1 1 12.04 20Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.600 1 2.800.1.2 1.800 2.800 4.400 3.900 1.600.7 2.200.7 3 .6.500-.1 1.400-.6 1.600-1.200.2-.6.2-1.100.1-1.200-.1-.1-.2-.2-.5-.3Z"/></svg>
+  </button>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" aria-label="Your list" aria-hidden="true">
+    <header><h2>My list</h2><button class="btn small ghost" id="close-cart">Close</button></header>
+    <div class="items" id="cart-items"></div>
+    <footer>
+      <div class="total"><span>Total (priced items)</span><span id="cart-total">₹0</span></div>
+      <label class="sr" for="cust-name">Your name</label>
+      <input id="cust-name" placeholder="Your name (optional)" autocomplete="name">
+      <button class="btn wa" id="send-order">Send list on WhatsApp</button>
+      <button class="link" id="clear-cart">Clear list</button>
+    </footer>
+  </aside>
+</div>
+
+<!-- ============ ADMIN PANEL ============ -->
+<div id="admin-view" class="admin hidden">
+  <div id="login-box" class="wrap">
+    <div class="panel login">
+      <h2 style="font-size:2rem">Owner login</h2>
+      <p>Sign in with your admin username and password.</p>
+      <div class="field"><label for="admin-user">Username</label><input id="admin-user" type="text" autocomplete="username"></div>
+      <div class="field"><label for="admin-pass">Password</label><input id="admin-pass" type="password" autocomplete="current-password"></div>
+      <p id="login-err" style="color:var(--red);font-weight:600;margin:.6rem 0 0" aria-live="polite"></p>
+      <div style="display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap"><button class="btn" id="login-go">Log in</button><button class="btn ghost" id="forgot-go" type="button">Forgot password?</button><a class="btn ghost" href="#/">Back to shop</a></div>
+      <div id="recovery-box" class="hidden" style="margin-top:1.5rem;border-top:2px solid var(--line);padding-top:1rem">
+        <h3>Recover admin access</h3><p>Answer all three security questions to reset your password.</p>
+        <div class="field"><label for="recover-1">1. What was the name of your first school?</label><input id="recover-1" autocomplete="off"></div>
+        <div class="field"><label for="recover-2">2. What was your 12th mark?</label><input id="recover-2" autocomplete="off"></div>
+        <div class="field"><label for="recover-3">3. What is Akram's favourite dish?</label><input id="recover-3" autocomplete="off"></div>
+        <div class="field"><label for="new-admin-pass">New password</label><input id="new-admin-pass" type="password" autocomplete="new-password"></div>
+        <div class="field"><label for="new-admin-pass2">Confirm new password</label><input id="new-admin-pass2" type="password" autocomplete="new-password"></div>
+        <p id="recover-err" style="color:var(--red);font-weight:600" aria-live="polite"></p>
+        <button class="btn" id="recover-submit" type="button">Verify answers &amp; reset password</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="admin-app" class="hidden">
+    <div class="admin-top"><div class="wrap bar">
+      <span class="brand-name">Admin: <span id="admin-shop"></span></span>
+      <a class="btn small yellow" href="#/">View shop</a>
+      <button class="btn small ghost" style="color:var(--paper);border-color:var(--paper)" id="logout">Log out</button>
+    </div></div>
+    <div class="wrap">
+      <div id="admin-warn"></div>
+      <div class="tabs" role="tablist" id="tabs">
+        <button role="tab" data-tab="products" aria-selected="true">Products</button>
+        <button role="tab" data-tab="categories" aria-selected="false">Categories</button>
+        <button role="tab" data-tab="settings" aria-selected="false">Shop settings</button>
+        <button role="tab" data-tab="backup" aria-selected="false">Backup</button>
+      </div>
+      <div class="panel" id="tab-products"></div>
+      <div class="panel hidden" id="tab-categories"></div>
+      <div class="panel hidden" id="tab-settings"></div>
+      <div class="panel hidden" id="tab-backup"></div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ---------- helpers ---------- */
+const $=(s,r=document)=>r.querySelector(s);
+const $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'₹'+Number(n).toLocaleString('en-IN');
+const uid=()=>'p'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+
+/* ---------- storage (falls back to memory if the browser blocks it) ---------- */
+const store={mem:{},persistent:true,
+  get(k){try{const v=localStorage.getItem(k);return v?JSON.parse(v):null}catch(e){this.persistent=false;return this.mem[k]??null}},
+  set(k,v){try{const raw=JSON.stringify(v);localStorage.setItem(k,raw);if(localStorage.getItem(k)!==raw)throw new Error('Storage verification failed');this.mem[k]=v;return true}catch(e){this.persistent=false;this.mem[k]=v;return false}},
+  saveAll(settings,categories,products){const ok=[this.set('abtc_settings',settings),this.set('abtc_categories',categories),this.set('abtc_products',products)];return ok.every(Boolean)}
+};
+store.get('abtc_probe');
+
+/* ---------- default data ---------- */
+const DEFAULT_SETTINGS={
+  shopName:'AB TOOLS CENTRE',
+  tagline:'Bosch, Stanley, DeWalt and more. Pick your tools, then order on WhatsApp.',
+  whatsapp:'', phone:'', email:'', address:'AB Tools Centre, Manapparai', lat:'', lng:'', hours:'',
+  whatsappGroup:'https://chat.whatsapp.com/Bms5lTa7WEl3YXBxP0nrQM?s=cl&p=a&iam=2',
+  mapUrl:'https://maps.app.goo.gl/URfL8qLdwEfzHN258',
+  about:'AB TOOLS CENTRE sells power tools and hand tools from brands such as Bosch, Stanley and DeWalt.\n\n[Owner: add your shop story here in Admin > Shop settings. For example, how long you have been in business and what you specialise in.]',
+  instagram:'https://www.instagram.com/ab_tools_centre_manapparai?lqvp=c3VlenljZmk0aHQ0',
+  facebook:'https://www.facebook.com/profile.php?id=100082955871310', youtube:'', logo:'', offerText:'', offerEnabled:false
+};
+const DEFAULT_CATEGORIES=['Drills','Grinders and cutters','Saws','Hand tools','Measuring','Safety gear'];
+const demo=(name,brand,category,desc)=>({id:uid(),name,brand,category,price:null,mrp:null,desc,image:'',inStock:true,demo:true});
+const DEFAULT_PRODUCTS=()=>[
+  demo('Cordless drill driver','Bosch','Drills','Demo item. Replace with your real product in Admin.'),
+  demo('Impact drill','DeWalt','Drills','Demo item. Replace with your real product in Admin.'),
+  demo('Angle grinder','Bosch','Grinders and cutters','Demo item. Replace with your real product in Admin.'),
+  demo('Circular saw','DeWalt','Saws','Demo item. Replace with your real product in Admin.'),
+  demo('Screwdriver set','Stanley','Hand tools','Demo item. Replace with your real product in Admin.'),
+  demo('Spanner set','Stanley','Hand tools','Demo item. Replace with your real product in Admin.'),
+  demo('Measuring tape','Stanley','Measuring','Demo item. Replace with your real product in Admin.'),
+  demo('Safety goggles','DeWalt','Safety gear','Demo item. Replace with your real product in Admin.')
+];
+
+let S=Object.assign({},DEFAULT_SETTINGS,store.get('abtc_settings')||{});
+let C=store.get('abtc_categories')||DEFAULT_CATEGORIES.slice();
+let P=store.get('abtc_products')||DEFAULT_PRODUCTS();
+let cart=store.get('abtc_cart')||[];
+const save=()=>store.saveAll(S,C,P);
+save();
+
+const state={q:'',cat:'All',brand:'All',sort:'featured'};
+let toastTimer;
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),3800)}
+
+/* ---------- WhatsApp ---------- */
+function waLink(text){const n=(S.whatsapp||'').replace(/\D/g,'');return n?`https://wa.me/${n}?text=${encodeURIComponent(text)}`:null}
+function openWA(text){
+  const l=waLink(text);
+  if(!l){toast('WhatsApp number is not set yet. Owner: add it in Admin > Shop settings.');return}
+  window.open(l,'_blank','noopener');
+}
+const greet=()=>`Hello ${S.shopName}, `;
+
+/* ---------- Google Maps ---------- */
+const hasCoords=()=>S.lat!==''&&S.lng!==''&&!isNaN(+S.lat)&&!isNaN(+S.lng);
+const placeQuery=()=>hasCoords()?`${S.lat},${S.lng}`:(S.address||'').trim();
+const hasPlace=()=>!!placeQuery();
+function haversine(a,b,c,d){const R=6371,r=x=>x*Math.PI/180,dLat=r(c-a),dLng=r(d-b);const h=Math.sin(dLat/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(dLng/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+function renderMap(){
+  const box=$('#map-box');
+  if(S.mapUrl){
+    box.innerHTML=`<a class="map-empty" href="${esc(S.mapUrl)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit"><div><h3 style="font-size:1.5rem;margin-bottom:.4rem">Find AB Tools Centre on Google Maps</h3><p>Tap here to open the exact shop location and get directions.</p><span class="btn yellow">Open Google Maps</span></div></a>`;
+  }else if(hasPlace()){
+    box.innerHTML=`<iframe title="Shop location on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=${encodeURIComponent(placeQuery())}&output=embed"></iframe>`;
+  }else{
+    box.innerHTML=`<div class="map-empty"><div><h3 style="font-size:1.5rem;margin-bottom:.4rem">Map coming soon</h3><p>Shop location will appear here.</p></div></div>`;
+  }
+  const q=placeQuery();
+  const open=$('#dir-open');
+  open.href=S.mapUrl|| (q?`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`:'#');
+  open.onclick=e=>{if(!q){e.preventDefault();toast('Shop address is not set yet. Owner: add it in Admin > Shop settings.')}};
+}
+$('#dir-me').addEventListener('click',()=>{
+  const q=placeQuery();
+  if(!q){toast('Shop address is not set yet. Owner: add it in Admin > Shop settings.');return}
+  if(!navigator.geolocation){window.open(`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(q)}`,'_blank','noopener');return}
+  const dist=$('#dist');dist.textContent='Finding your location...';
+  navigator.geolocation.getCurrentPosition(pos=>{
+    const {latitude:la,longitude:lo}=pos.coords;
+    if(hasCoords()){dist.textContent=`About ${haversine(la,lo,+S.lat,+S.lng).toFixed(1)} km from you in a straight line.`}else{dist.textContent=''}
+    window.open(`https://www.google.com/maps/dir/?api=1&origin=${la},${lo}&destination=${encodeURIComponent(q)}`,'_blank','noopener');
+  },err=>{
+    dist.textContent='';
+    toast(err.code===1?'Location permission was blocked. Allow location for this site, or use Open in Google Maps.':'Could not get your location. Use Open in Google Maps instead.');
+  },{enableHighAccuracy:true,timeout:10000});
+});
+
+/* ---------- shop rendering ---------- */
+const TILE_STYLES=[['#16202E','#F2C200'],['#F2C200','#16202E'],['#C9D1D9','#16202E'],['#C4321F','#F3F1EB']];
+function tileStyle(cat){const i=Math.max(0,C.indexOf(cat))%TILE_STYLES.length;return `--tbg:${TILE_STYLES[i][0]};--tfg:${TILE_STYLES[i][1]}`}
+
+function renderHeader(){
+  $('#shop-name').textContent=S.shopName;$('#foot-name').textContent=S.shopName;document.title=`${S.shopName} | Power tools and hand tools, order on WhatsApp`;
+  $('#tagline').textContent=S.tagline;
+  const mark=$('#logo-mark');
+  mark.innerHTML=S.logo?`<img src="${esc(S.logo)}" alt="">`:'AB';
+  $('#hero-address').textContent=S.address||'Find us on Google Maps and get directions from where you are.';
+  const names=[...new Set(['Bosch','Stanley','DeWalt',...P.map(p=>p.brand).filter(Boolean)])];
+  const row=names.concat(names,names,names).map(n=>`<span>${esc(n)}</span>`).join('');
+  $('#marquee').innerHTML=row+row;
+}
+function renderTape(){const t=$('#tape');let h='';for(let i=1;i<=72;i++)h+=`<span style="left:${i*40}px">${i}</span>`;t.innerHTML=h}
+
+function renderFilters(){
+  const brands=['All',...new Set(P.map(p=>p.brand).filter(Boolean))];
+  if(!brands.includes(state.brand))state.brand='All';
+  $('#brand-filter').innerHTML=brands.map(b=>`<option value="${esc(b)}"${b===state.brand?' selected':''}>${b==='All'?'All brands':esc(b)}</option>`).join('');
+  const cats=['All',...C];
+  if(!cats.includes(state.cat))state.cat='All';
+  $('#chips').innerHTML=cats.map(c=>`<button class="chip" data-cat="${esc(c)}" aria-pressed="${c===state.cat}">${esc(c)}</button>`).join('');
+}
+function renderGrid(){
+  let list=P.filter(p=>(state.cat==='All'||p.category===state.cat)&&(state.brand==='All'||p.brand===state.brand)&&(!state.q||(p.name+' '+p.brand+' '+p.category).toLowerCase().includes(state.q.toLowerCase())));
+  if(state.sort==='name')list.sort((a,b)=>a.name.localeCompare(b.name));
+  if(state.sort==='low')list.sort((a,b)=>(a.price??Infinity)-(b.price??Infinity));
+  if(state.sort==='high')list.sort((a,b)=>(b.price??-1)-(a.price??-1));
+  $('#grid').innerHTML=list.length?list.map(cardHTML).join(''):`<div class="empty"><h3 style="font-size:1.5rem;margin-bottom:.4rem">No tools match</h3><p>Try a different search or category, or ask us on WhatsApp. We may be able to get it for you.</p></div>`;
+}
+function cardHTML(p){
+  const off=p.price&&p.mrp&&p.mrp>p.price?Math.round((1-p.price/p.mrp)*100):0;
+  const img=p.image?`<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy">`:`<b>${esc(p.brand||p.category)}</b>`;
+  const price=p.price?`<strong>${money(p.price)}</strong>${off?`<s>${money(p.mrp)}</s><em>${off}% off</em>`:''}`:`<span class="ask">Ask for price</span>`;
+  return `<article class="card"><div class="tile" style="${tileStyle(p.category)}">${img}${off?`<span class="tag">${off}% off</span>`:''}${!p.inStock?`<span class="tag out">Out of stock</span>`:''}${p.demo?`<span class="tag demo">Demo item</span>`:''}</div>
+  <div class="card-body"><span class="card-meta">${esc(p.brand)}${p.brand&&p.category?' | ':''}${esc(p.category)}</span><h3>${esc(p.name)}</h3>${p.desc?`<p>${esc(p.desc)}</p>`:''}<div class="price">${price}</div>
+  <div class="card-actions"><button class="btn small" data-add="${p.id}"${p.inStock?'':' disabled'}>Add to list</button><button class="btn small wa" data-enq="${p.id}">Enquire</button></div></div></article>`;
+}
+function renderInfo(){
+  $('#about-text').innerHTML=esc(S.about).split(/\n{2,}/).map(t=>`<span style="display:block;margin-bottom:1rem">${t.replace(/\n/g,'<br>')}</span>`).join('');
+  const f=[];
+  f.push(`<div class="fact"><h3>Brands we stock</h3><p>${esc([...new Set(['Bosch','Stanley','DeWalt',...P.map(p=>p.brand).filter(Boolean)])].join(', '))}</p></div>`);
+  f.push(`<div class="fact"><h3>How to order</h3><p>Add tools to your list and send it to us on WhatsApp. We confirm price and stock with you.</p></div>`);
+  $('#facts').innerHTML=f.join('');
+  $('#hours-fact').innerHTML=`<h3>Opening hours</h3><p>${S.hours?esc(S.hours).replace(/\n/g,'<br>'):'Hours not added yet. Message us on WhatsApp to check.'}</p>`;
+  const c=[];
+  if(S.address)c.push(`<p>${esc(S.address)}</p>`);
+  if(S.whatsappGroup)c.push(`<p><a href="${esc(S.whatsappGroup)}" target="_blank" rel="noopener">Join our WhatsApp group</a></p>`);
+  if(S.phone)c.push(`<p><a href="tel:${esc(S.phone.replace(/[^\d+]/g,''))}">${esc(S.phone)}</a></p>`);
+  if(S.email)c.push(`<p><a href="mailto:${esc(S.email)}">${esc(S.email)}</a></p>`);
+  const soc=[['instagram','Instagram'],['facebook','Facebook'],['youtube','YouTube']].filter(([k])=>S[k]).map(([k,n])=>`<a class="btn small ghost" href="${esc(S[k])}" target="_blank" rel="noopener">${n}</a>`).join('');
+  if(soc)c.push(`<div class="socials">${soc}</div>`);
+  if(!c.length)c.push('<p>Contact details are coming soon. Use the WhatsApp button to reach us.</p>');
+  $('#contact-fact').innerHTML=`<h3>Contact</h3>${c.join('')}`;
+}
+function renderOfferBanner(){const el=$('#offer-banner'),track=$('#offer-banner-track');const msg=(S.offerText||'').trim();if(S.offerEnabled&&msg){el.classList.add('active');const safe=esc(msg);track.innerHTML=`<span>${safe}</span><span aria-hidden="true">${safe}</span><span aria-hidden="true">${safe}</span><span aria-hidden="true">${safe}</span>`}else{el.classList.remove('active');track.innerHTML=''}}
+function renderShop(){renderHeader();renderOfferBanner();renderFilters();renderGrid();renderInfo();renderMap();renderCart()}
+
+/* ---------- cart ---------- */
+const saveCart=()=>store.set('abtc_cart',cart);
+function renderCart(){
+  cart=cart.filter(i=>P.some(p=>p.id===i.id));
+  const count=cart.reduce((a,i)=>a+i.qty,0);
+  $('#cart-count').textContent=count;
+  const box=$('#cart-items');
+  if(!cart.length){box.innerHTML='<div class="empty" style="grid-column:auto"><p style="margin:0">Your list is empty. Add tools from the shop.</p></div>'}
+  else box.innerHTML=cart.map(i=>{const p=P.find(x=>x.id===i.id);return `<div class="line"><div><b>${esc(p.name)}</b><br><small>${esc(p.brand)} | ${p.price?money(p.price):'Ask for price'}</small></div><div class="qty"><button data-dec="${p.id}" aria-label="Fewer">-</button><span>${i.qty}</span><button data-inc="${p.id}" aria-label="More">+</button></div></div>`}).join('');
+  const total=cart.reduce((a,i)=>{const p=P.find(x=>x.id===i.id);return a+(p&&p.price?p.price*i.qty:0)},0);
+  $('#cart-total').textContent=money(total);
+  $('#send-order').disabled=!cart.length;
+}
+function addToCart(id){
+  const it=cart.find(i=>i.id===id);it?it.qty++:cart.push({id,qty:1});saveCart();renderCart();
+  const b=$('#cart-count');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');
+  toast('Added to your list');
+}
+function setDrawer(open){$('#drawer').classList.toggle('open',open);$('#scrim').classList.toggle('open',open);$('#drawer').setAttribute('aria-hidden',!open);if(open)$('#close-cart').focus()}
+function buildOrder(){
+  const name=$('#cust-name').value.trim();
+  let t=greet()+"I'd like to order these tools:\n\n";
+  let total=0,unpriced=false;
+  cart.forEach((i,n)=>{const p=P.find(x=>x.id===i.id);if(!p)return;
+    t+=`${n+1}. ${p.name}${p.brand?` (${p.brand})`:''} x ${i.qty}${p.price?` - ${money(p.price)} each`:' - price to confirm'}\n`;
+    if(p.price)total+=p.price*i.qty;else unpriced=true});
+  if(total)t+=`\nTotal of priced items: ${money(total)}${unpriced?' (some prices to confirm)':''}`;
+  if(name)t+=`\n\nName: ${name}`;
+  return t;
+}
+
+/* ---------- shop events ---------- */
+$('#q').addEventListener('input',e=>{state.q=e.target.value;renderGrid()});
+$('#brand-filter').addEventListener('change',e=>{state.brand=e.target.value;renderGrid()});
+$('#sort').addEventListener('change',e=>{state.sort=e.target.value;renderGrid()});
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;state.cat=b.dataset.cat;renderFilters();renderGrid()});
+$('#grid').addEventListener('click',e=>{
+  const a=e.target.closest('[data-add]');if(a)addToCart(a.dataset.add);
+  const q=e.target.closest('[data-enq]');
+  if(q){const p=P.find(x=>x.id===q.dataset.enq);openWA(`${greet()}I'd like to know the price and stock for: ${p.name}${p.brand?` (${p.brand})`:''}.`)}
+});
+$('#cart-items').addEventListener('click',e=>{
+  const inc=e.target.closest('[data-inc]'),dec=e.target.closest('[data-dec]');
+  if(inc){cart.find(i=>i.id===inc.dataset.inc).qty++}
+  if(dec){const it=cart.find(i=>i.id===dec.dataset.dec);it.qty--;if(it.qty<1)cart=cart.filter(i=>i!==it)}
+  if(inc||dec){saveCart();renderCart()}
+});
+$('#open-cart').addEventListener('click',()=>setDrawer(true));
+$('#close-cart').addEventListener('click',()=>setDrawer(false));
+$('#scrim').addEventListener('click',()=>setDrawer(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setDrawer(false)});
+$('#clear-cart').addEventListener('click',()=>{cart=[];saveCart();renderCart()});
+$('#send-order').addEventListener('click',()=>openWA(buildOrder()));
+$('#fab-wa').addEventListener('click',()=>openWA(`${greet()}I have a question about your tools.`));
+$('#hero-wa').addEventListener('click',()=>openWA(`${greet()}I have a question about your tools.`));
+$$('[data-jump]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const el=document.getElementById(a.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth'})}));
+
+/* ---------- admin ---------- */
+// Client-side credential checks. For real server-grade protection, host behind server authentication.
+let authed=false;
+let editingId=null;
+const AUTH_SALT='ABTC-Admin-Auth-v1-2026';
+const AUTH_ITERATIONS=310000;
+const DEFAULT_ADMIN_HASH='n29HemEEzwBu+CVMQTpvdfsViVuAsjlr2uhN7nvCs3c=';
+const RECOVERY_HASHES=[
+ 'kkuBaJtYeTj+MhJf3KZ3E/50L+JCsb6RdXfXXoo47bY=',
+ 'cZ6aNLEqZsXCob6hhmjupmjUVsCDDspvJXIB9XSWmE8=',
+ 'Mp3vBzs/BHB1XZq0rioVaFSiYLNtZ3ouYShXInMh/eM='
+];
+const ADMIN_USERNAME='Rajabanu@1999';
+let failedLogins=0, lockUntil=0;
+async function hashSecret(value,salt=AUTH_SALT){
+  if(!window.crypto?.subtle) throw new Error('Secure password checking is not available in this browser. Open the site in an up-to-date browser.');
+  const enc=new TextEncoder();
+  const key=await crypto.subtle.importKey('raw',enc.encode(value),'PBKDF2',false,['deriveBits']);
+  const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt:enc.encode(salt),iterations:AUTH_ITERATIONS,hash:'SHA-256'},key,256);
+  return btoa(String.fromCharCode(...new Uint8Array(bits)));
+}
+function currentAdminHash(){return localStorage.getItem('abtc_admin_pw_hash')||DEFAULT_ADMIN_HASH}
+function constantTimeEqual(a,b){if(a.length!==b.length)return false;let n=0;for(let i=0;i<a.length;i++)n|=a.charCodeAt(i)^b.charCodeAt(i);return n===0}
+
+function showTab(name){
+  $$('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===name));
+  ['products','categories','settings','backup'].forEach(t=>$('#tab-'+t).classList.toggle('hidden',t!==name));
+  ({products:renderAdminProducts,categories:renderAdminCategories,settings:renderAdminSettings,backup:renderAdminBackup})[name]();
+}
+function adminWarn(){
+  const w=[];
+  if(!store.persistent)w.push('Browser storage is blocked or unavailable. Changes may not remain after closing this page. Use a normal browser tab on a hosted website and keep regular backups.');
+  if(!S.whatsapp)w.push('WhatsApp number is not set. Add it in Shop settings so orders and enquiries reach you.');
+  if(!S.address&&!hasCoords())w.push('Shop address is not set. Add it in Shop settings to show the map.');
+  $('#admin-warn').innerHTML=w.map(t=>`<div class="notice">${esc(t)}</div>`).join('');
+}
+function renderAdminProducts(){
+  const e=editingId&&editingId!=='new'?P.find(p=>p.id===editingId):null;
+  const f=editingId?`<h3 style="font-size:1.6rem;margin-bottom:1rem">${e?'Edit product':'Add product'}</h3>
+  <div class="form-grid">
+   <div class="field"><label for="f-name">Product name</label><input id="f-name" value="${esc(e?.name)}"></div>
+   <div class="field"><label for="f-brand">Brand</label><input id="f-brand" list="brands" value="${esc(e?.brand)}"><datalist id="brands">${[...new Set(['Bosch','Stanley','DeWalt',...P.map(p=>p.brand)])].map(b=>`<option value="${esc(b)}">`).join('')}</datalist></div>
+   <div class="field"><label for="f-cat">Category</label><select id="f-cat">${C.map(c=>`<option${e&&e.category===c?' selected':''}>${esc(c)}</option>`).join('')}</select></div>
+   <div class="field"><label for="f-price">Selling price (₹)</label><input id="f-price" type="number" min="0" step="any" value="${e?.price??''}"><small>Leave empty to show "Ask for price".</small></div>
+   <div class="field"><label for="f-mrp">MRP (₹), optional</label><input id="f-mrp" type="number" min="0" step="any" value="${e?.mrp??''}"><small>Shows a discount badge when higher than the selling price.</small></div>
+   <div class="field"><label for="f-img">Photo</label><input id="f-img" type="file" accept="image/*"><small>${e?.image?'A photo is saved. Choose a new one to replace it.':'Optional. Without a photo the brand name is shown.'}</small></div>
+   <div class="field full"><label for="f-desc">Short description</label><textarea id="f-desc" rows="3">${esc(e?.desc)}</textarea></div>
+   <div class="field full check"><input id="f-stock" type="checkbox"${!e||e.inStock?' checked':''}><label for="f-stock">In stock</label></div>
+  </div>
+  <div style="display:flex;gap:.6rem;margin-top:1.2rem"><button class="btn" id="p-save">Save product</button><button class="btn ghost" id="p-cancel">Cancel</button></div>`
+  :`<div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1rem"><h3 style="font-size:1.6rem">Products (${P.length})</h3><button class="btn yellow" id="p-new">Add product</button></div>
+  <table class="table"><thead><tr><th></th><th>Name</th><th class="hide-s">Category</th><th>Price</th><th>Stock</th><th></th></tr></thead><tbody>
+  ${P.map(p=>`<tr><td>${p.image?`<img class="thumb" src="${esc(p.image)}" alt="">`:'<span class="thumb" style="display:block"></span>'}</td><td><b>${esc(p.name)}</b><br><small>${esc(p.brand)}${p.demo?' | Demo item':''}</small></td><td class="hide-s">${esc(p.category)}</td><td>${p.price?money(p.price):'Ask'}</td><td><button class="btn small ghost" data-stock="${p.id}">${p.inStock?'In stock':'Out'}</button></td><td class="act"><button class="btn small" data-edit="${p.id}">Edit</button><button class="btn small danger" data-del="${p.id}">Delete</button></td></tr>`).join('')}
+  </tbody></table>`;
+  $('#tab-products').innerHTML=f;
+}
+function renderAdminCategories(){
+  $('#tab-categories').innerHTML=`<h3 style="font-size:1.6rem;margin-bottom:.4rem">Manage categories</h3>
+  <p style="margin:.2rem 0 1rem;color:var(--steel)">Add a category here. It will immediately appear in the shop filters and the product form.</p>
+  <div class="form-grid" style="grid-template-columns:minmax(0,1fr) auto;align-items:end;margin-bottom:1rem">
+    <div class="field"><label for="c-new">New category name</label><input id="c-new" type="text" maxlength="50" placeholder="e.g. Welding machines" autocomplete="off"></div>
+    <button type="button" class="btn yellow" id="c-add">＋ Add category</button>
+  </div>
+  <p id="category-save-status" class="save-status" role="status" aria-live="polite"></p>
+  <div class="table-wrap"><table class="table"><thead><tr><th>Category</th><th>Products</th><th>Actions</th></tr></thead><tbody>${C.map((c,i)=>`<tr><td><b>${esc(c)}</b></td><td>${P.filter(p=>p.category===c).length}</td><td class="act"><button type="button" class="btn small ghost" data-crename="${i}">Rename</button><button type="button" class="btn small danger" data-cdel="${i}">Delete</button></td></tr>`).join('')||'<tr><td colspan="3">No categories yet. Add your first category above.</td></tr>'}</tbody></table></div>`;
+  const input=$('#c-new');
+  input?.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();addCategory()}});
+}
+function addCategory(){
+  const input=$('#c-new'); const v=(input?.value||'').trim().replace(/\s+/g,' ');
+  if(!v){toast('Enter a category name first.');input?.focus();return}
+  if(C.some(c=>String(c).toLowerCase()===v.toLowerCase())){toast('That category already exists.');input?.focus();return}
+  C.push(v);
+  const ok=save();
+  renderShop(); renderAdminCategories();
+  const status=$('#category-save-status');
+  if(ok){if(status)status.textContent='✓ Category added and saved on this device.';toast('Category added and saved');}
+  else{if(status)status.textContent='⚠ Category added for this session, but browser storage failed. It may not remain after closing the site.';toast('Category added, but could not be saved permanently.');}
+}
+function renderAdminSettings(){
+  const fld=(id,label,val,hint,type='text')=>`<div class="field"><label for="s-${id}">${label}</label><input id="s-${id}" type="${type}" value="${esc(val)}">${hint?`<small>${hint}</small>`:''}</div>`;
+  $('#tab-settings').innerHTML=`<h3 style="font-size:1.6rem;margin-bottom:1rem">Shop settings</h3><div class="form-grid">
+  ${fld('shopName','Shop name',S.shopName)}
+  ${fld('tagline','Homepage line',S.tagline)}
+  ${fld('whatsapp','WhatsApp number',S.whatsapp,'Digits with country code, no plus sign or spaces. Example format: 91 then your 10-digit number.')}
+  ${fld('phone','Phone (for calls)',S.phone)}
+  ${fld('email','Email',S.email,'','email')}
+  ${fld('hours','Opening hours',S.hours,'Example: Mon to Sat, 10 am to 8 pm')}
+  <div class="field full"><label for="s-address">Shop address</label><textarea id="s-address" rows="2">${esc(S.address)}</textarea><small>Used for the Google Maps section and directions.</small></div>
+  ${fld('lat','Latitude (optional)',S.lat,'For an exact pin. In Google Maps, right-click your shop and click the numbers to copy them.')}
+  ${fld('lng','Longitude (optional)',S.lng,'If set, customers also see their distance to your shop.')}
+  <div class="field full"><label for="s-about">About text</label><textarea id="s-about" rows="5">${esc(S.about)}</textarea></div>
+  ${fld('instagram','Instagram link',S.instagram,'Full link starting with https://')}
+  ${fld('facebook','Facebook link',S.facebook)}
+  ${fld('youtube','YouTube link',S.youtube)}
+  ${fld('whatsappGroup','WhatsApp group invite link',S.whatsappGroup,'Full WhatsApp group invite URL.')}
+  ${fld('mapUrl','Google Maps shop link',S.mapUrl,'Paste your exact Google Maps shop link.')}
+  <div class="field full"><label for="s-offer">Scrolling offer banner text</label><input id="s-offer" value="${esc(S.offerText||'')}" placeholder="Example: Festival Offers • Special Discounts • Visit AB Tools Centre"><small>Enter the offer message customers should see scrolling across the top of the shop.</small></div>
+  <div class="field full check"><input id="s-offer-enabled" type="checkbox" ${S.offerEnabled?'checked':''}><label for="s-offer-enabled">Show scrolling offer banner</label></div>
+  <div class="field"><label for="s-logo">Logo</label><input id="s-logo" type="file" accept="image/*"><small>${S.logo?'A logo is saved. Choose a new one to replace it.':'Optional. Square images work best.'}</small></div>
+  </div><div style="margin-top:1.2rem"><button class="btn" id="s-save">Save settings</button><p id="settings-save-status" class="save-status" role="status" aria-live="polite"></p></div>`;
+}
+function renderAdminBackup(){
+  $('#tab-backup').innerHTML=`<h3 style="font-size:1.6rem;margin-bottom:.5rem">Backup</h3>
+  <p>All shop data is kept in this browser. Download a backup file regularly, and use it to move your shop to another device.</p>
+  <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0"><button class="btn yellow" id="b-export">Download backup</button><label class="btn ghost" for="b-import" style="cursor:pointer">Restore from backup</label><input id="b-import" type="file" accept="application/json" class="sr"></div>
+  <p><button class="btn danger small" id="b-reset">Reset to demo products</button></p>`;
+}
+
+function imageToDataURL(file,max=800){return new Promise((res,rej)=>{const r=new FileReader();r.onerror=rej;r.onload=()=>{const im=new Image();im.onerror=rej;im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);res(c.toDataURL('image/jpeg',.82))};im.src=r.result};r.readAsDataURL(file)})}
+function refreshAfterAdmin(){const ok=save();adminWarn();renderShop();if(!ok)toast('Warning: browser storage is blocked; changes may not persist. Download a backup.')}
+
+$('#tab-products').addEventListener('click',async e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.id==='p-new'){editingId='new';renderAdminProducts()}
+  if(t.id==='p-cancel'){editingId=null;renderAdminProducts()}
+  if(t.dataset.edit){editingId=t.dataset.edit;renderAdminProducts()}
+  if(t.dataset.del){const p=P.find(x=>x.id===t.dataset.del);if(confirm(`Delete "${p.name}"? This cannot be undone.`)){P=P.filter(x=>x!==p);refreshAfterAdmin();renderAdminProducts()}}
+  if(t.dataset.stock){const p=P.find(x=>x.id===t.dataset.stock);p.inStock=!p.inStock;refreshAfterAdmin();renderAdminProducts()}
+  if(t.id==='p-save'){
+    const name=$('#f-name').value.trim();
+    if(!name){toast('Enter a product name.');return}
+    const old=editingId!=='new'?P.find(p=>p.id===editingId):null;
+    const num=v=>v===''?null:Math.max(0,Number(v));
+    const rec={id:old?old.id:uid(),name,brand:$('#f-brand').value.trim(),category:$('#f-cat').value,price:num($('#f-price').value),mrp:num($('#f-mrp').value),desc:$('#f-desc').value.trim(),image:old?old.image:'',inStock:$('#f-stock').checked,demo:false};
+    const file=$('#f-img').files[0];
+    if(file){try{rec.image=await imageToDataURL(file)}catch(err){toast('That photo could not be read. Try a JPG or PNG.');return}}
+    if(old)P[P.indexOf(old)]=rec;else P.unshift(rec);
+    editingId=null;refreshAfterAdmin();renderAdminProducts();toast('Product saved');
+  }
+});
+$('#tab-categories').addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.id==='c-add'){e.preventDefault();addCategory();return}
+  if(t.dataset.crename!==undefined){const i=Number(t.dataset.crename);if(!C[i])return;const v=prompt('New name for this category:',C[i]);if(v&&v.trim()&&v.trim()!==C[i]){const nv=v.trim().replace(/\s+/g,' ');if(C.some((c,j)=>j!==i&&c.toLowerCase()===nv.toLowerCase())){toast('A category with that name already exists.');return}const old=C[i];P.forEach(p=>{if(p.category===old)p.category=nv});C[i]=nv;const ok=save();renderShop();renderAdminCategories();toast(ok?'Category renamed and saved':'Category renamed for this session, but storage failed.')}}
+  if(t.dataset.cdel!==undefined){const i=Number(t.dataset.cdel);if(!C[i])return;const n=P.filter(p=>p.category===C[i]).length;if(n){toast(`Move or delete the ${n} product(s) in this category first.`);return}if(confirm(`Delete category "${C[i]}"?`)){C.splice(i,1);const ok=save();renderShop();renderAdminCategories();toast(ok?'Category deleted and saved':'Category deleted for this session, but storage failed.')}}
+});
+$('#tab-settings').addEventListener('click',async e=>{
+  if(e.target.id!=='s-save')return;
+  const g=id=>$('#s-'+id).value.trim();
+  const lat=g('lat'),lng=g('lng');
+  if((lat!==''&&!Number.isFinite(Number(lat)))||(lng!==''&&!Number.isFinite(Number(lng)))){toast('Latitude and longitude must be valid numbers.');return}
+  const keys=['shopName','tagline','phone','email','hours','address','lat','lng','about','instagram','facebook','youtube','whatsappGroup','mapUrl'];
+  keys.forEach(k=>S[k]=g(k));
+  S.whatsapp=g('whatsapp').replace(/\D/g,'');
+  S.offerText=$('#s-offer').value.trim();S.offerEnabled=$('#s-offer-enabled').checked;
+  const f=$('#s-logo').files[0];
+  if(f){try{S.logo=await imageToDataURL(f,256)}catch(err){toast('That logo could not be read. Try a JPG or PNG.');return}}
+  const ok=save();
+  renderShop();$('#admin-shop').textContent=S.shopName;renderAdminSettings();adminWarn();
+  const status=$('#settings-save-status');
+  if(ok){status.textContent='✓ Settings saved successfully on this device.';toast('Settings saved successfully');}
+  else{status.textContent='⚠ Changes are active now, but browser storage is blocked. They may be lost when this page closes. Download a backup or open the site through a web host.';toast('Could not permanently save: browser storage is blocked.');}
+});
+$('#tab-backup').addEventListener('click',e=>{
+  if(e.target.id==='b-export'){
+    const blob=new Blob([JSON.stringify({settings:S,categories:C,products:P},null,2)],{type:'application/json'});
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ab-tools-centre-backup.json';a.click();URL.revokeObjectURL(a.href);
+  }
+  if(e.target.id==='b-reset'&&confirm('Replace all products and categories with the demo set? Your shop settings stay.')){C=DEFAULT_CATEGORIES.slice();P=DEFAULT_PRODUCTS();cart=[];saveCart();refreshAfterAdmin();toast('Demo products restored')}
+});
+$('#tab-backup').addEventListener('change',e=>{
+  if(e.target.id!=='b-import')return;
+  const f=e.target.files[0];if(!f)return;
+  const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(!d.products||!d.categories)throw 0;S=Object.assign({},DEFAULT_SETTINGS,d.settings);C=d.categories;P=d.products;refreshAfterAdmin();toast('Backup restored')}catch(err){toast('That file is not a valid backup.')}};
+  r.readAsText(f);
+});
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b){editingId=null;showTab(b.dataset.tab)}});
+async function login(){
+  const err=$('#login-err');
+  if(Date.now()<lockUntil){err.textContent=`Too many attempts. Try again in ${Math.ceil((lockUntil-Date.now())/1000)} seconds.`;return}
+  const username=$('#admin-user').value;
+  const password=$('#admin-pass').value;
+  try{
+    const entered=await hashSecret(password);
+    if(username===ADMIN_USERNAME&&constantTimeEqual(entered,currentAdminHash())){
+      authed=true;failedLogins=0;$('#admin-pass').value='';err.textContent='';route();
+    }else{
+      failedLogins++;if(failedLogins>=5){lockUntil=Date.now()+30000;failedLogins=0;err.textContent='Too many incorrect attempts. Login is locked for 30 seconds.'}
+      else err.textContent='Username or password is incorrect.';
+      $('#admin-pass').value='';
+    }
+  }catch(e){err.textContent=e.message||'Unable to verify login in this browser.'}
+}
+$('#login-go').addEventListener('click',login);
+['#admin-user','#admin-pass'].forEach(id=>$(id).addEventListener('keydown',e=>{if(e.key==='Enter')login()}));
+$('#forgot-go').addEventListener('click',()=>{$('#recovery-box').classList.toggle('hidden');$('#recover-err').textContent=''});
+$('#recover-submit').addEventListener('click',async()=>{
+  const err=$('#recover-err');
+  const answers=[$('#recover-1').value.trim().toLowerCase(),$('#recover-2').value.trim().toLowerCase(),$('#recover-3').value.trim().toLowerCase()];
+  const pw=$('#new-admin-pass').value,pw2=$('#new-admin-pass2').value;
+  if(answers.some(a=>!a)||!pw||!pw2){err.textContent='Please answer all questions and enter the new password.';return}
+  if(pw.length<12){err.textContent='Choose a password with at least 12 characters.';return}
+  if(pw!==pw2){err.textContent='The new passwords do not match.';return}
+  try{
+    const checks=await Promise.all(answers.map(a=>hashSecret(a)));
+    if(!checks.every((v,i)=>constantTimeEqual(v,RECOVERY_HASHES[i]))){err.textContent='One or more answers are incorrect.';return}
+    const newHash=await hashSecret(pw);
+    localStorage.setItem('abtc_admin_pw_hash',newHash);
+    $('#recover-box').classList.add('hidden');$('#recover-1').value=$('#recover-2').value=$('#recover-3').value=$('#new-admin-pass').value=$('#new-admin-pass2').value='';
+    err.textContent='';$('#login-err').textContent='Password reset successfully. Please log in with your new password.';
+  }catch(e){err.textContent=e.message||'Password reset failed. Please try again.'}
+});
+$('#logout').addEventListener('click',()=>{authed=false;location.hash='#/'});
+
+/* ---------- routing ---------- */
+function route(){
+  const admin=location.hash==='#/admin';
+  $('#shop-view').classList.toggle('hidden',admin);
+  $('#admin-view').classList.toggle('hidden',!admin);
+  if(admin){
+    $('#login-box').classList.toggle('hidden',authed);
+    $('#admin-app').classList.toggle('hidden',!authed);
+    if(authed){$('#admin-shop').textContent=S.shopName;adminWarn();showTab('products')}
+    window.scrollTo(0,0);
+  }else{authed=false;renderShop()}
+}
+window.addEventListener('hashchange',route);
+renderTape();route();
+</script>
+</body>
+</html>
